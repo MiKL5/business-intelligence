@@ -1,41 +1,40 @@
-# **L’OLAP** <a href="../"> <img src="../../assets/atomicBi.png" alt="Business intelligence" align="right" height="64px"> </a>
-L’OLAP, ou traitement analytique en ligne, est une technologie qui permet d’effectuer à grande vitesse des requêtes complexes ou des analyses multidimensionnelles sur de grands volumes de données dans un entrepôt de données, un [data lake](docs/dataLake) ou un autre référentiel de données. L’OLAP est utilisé dans la business intelligence (BI), l’aide à la décision et dans diverses applications de prévision et de production de rapports d’entreprise.  
-La plupart des données d’entreprise ont plusieurs dimensions, c’est-à-dire plusieurs catégories dans lesquelles elles sont décomposées à des fins de _présentation_ ou de _suivi ou d’analyse_ :
-* *les chiffres de vente peuvent avoir plusieurs dimensions liées au lieu :
-    *  région ;
-    *  le pays ;
-    *  l’état/province ;
-    *  le magasin.
-* *à la période :
-    * Année ;
-    *  Mois ;
-    *  Semaine ;
-    *  Jour.
-    *  au produit :
-       *  vêtements (hommes/femmes/enfants),
-       *  marque ; type ;
-       *  et plus encore.
+# **L’OLAP** <a href="../"><img src="../../assets/icons/bi.png" alt="Business intelligence" align="right" height="64px"></a>
+L’OLAP (*Online Analytical Processing*, ou traitement analytique en ligne) est une technologie permettant d’effectuer à grande vitesse des requêtes complexes et des analyses multidimensionnelles sur de grands volumes de données au sein d’un entrepôt de données (*Data Warehouse*), d’un [Data Lake](dataLake/) ou d’un autre référentiel analytique. L’OLAP est utilisé en *Business Intelligence* (BI), en aide à la décision ainsi que dans diverses applications de prévision et de production de rapports d’entreprise.
 
-Nonobastant, dans un data warehouse ou un data lake, les ensembles de données sont stockés dans des tables, pouvant organiser les données selon seulement deux de ces dimensions à la fois. L’OLAP extrait les données de plusieurs ensembles de données relationnelles et les réorganise dans un format multidimensionnel qui permet un traitement très rapide et une analyse génératrice d’informations.  
+La plupart des données d’entreprise comportent plusieurs dimensions, c’est-à-dire plusieurs axes selon lesquels elles sont décomposées à des fins de _présentation_, de _suivi_ ou d’_analyse_. Par exemple, les chiffres de vente peuvent être analysés selon :
+* **Le lieu :**
+  * Région ;
+  * Pays ;
+  * État / province ;
+  * Magasin.
+* **La période :**
+  * Année ;
+  * Mois ;
+  * Semaine ;
+  * Jour.
+* **Le produit :**
+  * Catégorie (vêtements hommes / femmes / enfants) ;
+  * Marque ;
+  * Type de produit.
+
+Toutefois, dans un *Data Warehouse* ou un *Data Lake*, les ensembles de données sont souvent stockés dans des tables relationnelles, n’organisant nativement les données que selon deux dimensions à la fois. L’OLAP extrait les données de plusieurs tables relationnelles et les réorganise dans un format multidimensionnel afin d’offrir un traitement très rapide et une analyse exploratoire fluide.
 ## **Comment fonctionne l’OLAP ?**
-La première étape du fonctionnement de l’OLAP est la collecte de données d’une ou plusieurs sources, cet ensemble est ensuite stocké dans des datawarehouses. Puis, OLAP rassemble et organise des bases de données sous forme de cubes OLAP afin de privilégier la vitesse des analyses. Un cube contient des données triées au sein de tables _dites dimensionnelles_ et _dont les dimensions sont ensuite renseignées par les utilisateurs_.
-![Ceci est un cube OLAP](../../assets/olapCube.png)
+La première étape consiste à collecter les données depuis une ou plusieurs sources pour les centraliser dans un *Data Warehouse*. Le moteur OLAP agrège et organise ensuite ces données sous forme de **cubes OLAP** afin de maximiser la vitesse d’interrogation. Un cube contient des mesures (*faits*) triées au sein de _tables dimensionnelles_, dont les axes d’analyse sont ensuite explorés par les utilisateurs.
+
+<p align="center"><img src="../../assets/illustrations/olapCube.png" alt="Schéma d’un cube OLAP" width="60%"></p>
+
 ## **Qu’est-ce qu’un cube OLAP ?**
-C’est l’élément central de la plupart des systèmes OLAP,une base de données multidimensionnelle organisée en tables permettant le traitement et l’analyse de plusieurs dimensions de données beaucoup plus rapidement et efficacement qu’une base de données relationnelle.
-Une table de base de données relationnelle est structurée comme une feuille de calcul et stocke des enregistrements individuels dans un format bidimensionnel (ligne et colonne). Chaque « fait » de donnée de la base de données se trouve à l’intersection de deux dimensions (une ligne et une colonne), qui peuvent être par exemple la région et les ventes totales.  
-Les outils de reporting SQL et de base de données relationnelle peuvent certes interroger, rapporter et analyser des données multidimensionnelles stockées dans des tables, mais les performances ralentissent à mesure que les volumes de données augmentent. Et il faut beaucoup de travail pour réorganiser les résultats de manière à se focaliser sur différentes dimensions.  
-Le cube OLAP étend la table à des couches supplémentaires dont chacune ajoutant des dimensions supplémentaires, généralement le niveau suivant dans la « hiérarchie conceptuelle » de la dimension.  
-* La couche supérieure du cube peut organiser les ventes par région ; 
-* Les couches supplémentaires peuvent être le pays ;
-* L’État/la province ;
-*  La ville et même un magasin spécifique.  
+Élément central de la majorité des systèmes OLAP, un cube est une structure de données multidimensionnelle permettant le traitement et l’analyse simultanés de plusieurs axes beaucoup plus rapidement qu’une base de données relationnelle classique.
 
-Théoriquement, un cube peut contenir un nombre infini de couches. Un cube OLAP représentant plus de trois dimensions est parfois appelé un hypercube. Des plus petits cubes peuvent également exister au sein des couches : 
-* Chaque couche de magasin peut contenir des cubes organisant les ventes par vendeur et par produit. 
+Une table relationnelle est structurée comme une feuille de calcul et stocke des enregistrements dans un format bidimensionnel (lignes et colonnes). Chaque « fait » (mesure) se situe à l’intersection de deux dimensions, comme la région et le total des ventes. Bien que les outils SQL puissent interroger ces données, les performances se dégradent lorsque la volumétrie augmente et le croisement dynamique de multiples axes devient coûteux.
 
-En pratique, les analystes de données créeront des cubes OLAP contenant uniquement les couches dont ils ont besoin, pour une analyse et des performances optimales.  
+Le cube OLAP étend la table à des couches supplémentaires, chacune ajoutant une dimension ou un niveau dans la « hiérarchie conceptuelle » d’un axe :
+* La couche supérieure peut agréger les ventes par **région** ;
+* Les niveaux inférieurs détaillent ensuite par **pays** ;
+* Puis par **État / province** ;
+* Et enfin par **ville**, voire par **magasin spécifique**.
 
+Théoriquement, un cube peut comporter un nombre arbitraire de dimensions (on parle alors d’**hypercube** au-delà de trois dimensions). Des sous-cubes peuvent également exister à l’intérieur d’un niveau donné : par exemple, chaque magasin peut organiser ses ventes par vendeur et par produit. En pratique, les analystes conçoivent des cubes ciblés ne contenant que les dimensions nécessaires afin d’optimiser les performances et la lisibilité.
 ___
->>> Sources  
-[IBM]( https://www.ibm.com/fr-fr/topics/olap#:~:text=IBM-,Qu'est%2Dce%20que%20l'OLAP%20%3F,un%20autre%20r%C3%A9f%C3%A9rentiel%20de%20donn%C3%A9es./)  
-[DataScientest]( https://datascientest.com/olap-tout-savoir-sur-cette-puissante-organisation-des-bases-de-donnees)  
+> **Sources**  
+> [IBM – Qu’est-ce que l’OLAP ?](https://www.ibm.com/fr-fr/topics/olap) &nbsp; · &nbsp; [DataScientest – OLAP : tout savoir sur cette organisation des bases de données](https://datascientest.com/olap-tout-savoir-sur-cette-puissante-organisation-des-bases-de-donnees)
