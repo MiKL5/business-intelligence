@@ -2,35 +2,25 @@
 <div align="center">
 
 La BI (Business Intelligence) est l’ensemble des méthodes, technologies et pratiques permettant de collecter, préparer, analyser et présenter des données pour soutenir la prise de décision. Elle transforme des données brutes en informations exploitables via des rapports, tableaux de bord et visualisations, afin d’améliorer l’efficacité opérationnelle, la performance commerciale et la stratégie.
-</div><hr><br>
 
-[PostgreSQL](https://github.com/MiKL5/PostgreSQL) <a href="https://github.com/MiKL5/PostgreSQL"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" align="left" height="20px"> </a>  
-[SQL Server](https://github.com/MiKL5/SQLserver) <a href="https://github.com/MiKL5/SQLserver"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="SQL Server" align="left" height="20px"> </a>  
-[MongoDB](https://github.com/MiKL5/MongoDB) <a href="https://github.com/MiKL5/MongoDB"> <img src="assets/mongodb_original_logo_icon_146424.svg" alt="MongoDB" align="left" height="20px"> </a>  
+<br><div align="center">
+<a href="docs"><img src="assets/bi.webp" alt="Business Intelligence" width="800"></a></div><br><br>
+<h2><b>Projets</b></h2>
 
+<h3 align="left">Power BI<img align="right" src="assets/powerBi.svg" alt="Power BI" height="48px"></h3><br><div align="center">
 
-[Power BI](https://github.com/MiKL5/PowerBI) <a href="https://github.com/MiKL5/PowerBI"> <img src="assets/powerBi.svg" alt="Power BI" align="left" height="20px"> </a>  
-<!-- [Google Big Query](projects/sp98) <a href=""> <img src="https://www.gstatic.com/bricks/image/d1a2346b57ea1c97bc4f8f01f289620f45c33d66bcd5b1372252fce3533cae4a.svg" alt="Google Big Query" align="left" height="20px"> </a>  
-[Locker Studio](projects/sp98) <a href=""> <img src="https://www.gstatic.com/analytics-lego/svg/ic_looker_studio.svg" alt="Google Lokker Studio" align="left" height="20px"> </a>   -->
+Projet | Compétence mobilisée
+:-:|:-:
+[Cinéma](https://github.com/MiKL5/PowerBI/tree/main/coursework/3_cinema) | Modélisation et visualisation
+[Création de rapport](https://github.com/MiKL5/PowerBI/tree/main/coursework/5_creationDeRapport) | Conception de rapport
+[Langage DAX](https://github.com/MiKL5/PowerBI/tree/main/coursework/7_dax) | Mesures et calculs
+[Chiffres d’affaires des ventes](https://github.com/MiKL5/PowerBI/tree/main/coursework/9_tpVentes) | Indicateurs commerciaux
+[Analyse des ventes](https://github.com/MiKL5/PowerBI/tree/main/coursework/10_tpVentes1) | Analyse décisionnelle
 
-<br><div align="center"><!--<br>-->
-<a href="docs"><img src="assets/bi.webp" alt="Business Intelligence" width="800"></a><br><br><h2><b>Projets</b></h2>
-<h3 align="left">Power BI<a href="https://github.com/MiKL5/PowerBI"><img align="right" src="assets/powerBi.svg" alt="Power BI" height="48px"></a></h3></div> 
+<br><h3><b>Sources de données</b></h3>
 
-[Cinéma](https://github.com/MiKL5/PowerBI/tree/master/3_cinema)  
-[Création de rapport](https://github.com/MiKL5/PowerBI/tree/master/6_rapportCinema)  
-[Langage DAX](https://github.com/MiKL5/PowerBI/tree/master/8_tpDax)  
-[Chiffres d’affaires des ventes](https://github.com/MiKL5/PowerBI/blob/master/9_tpVentes)  
-[Analyse des ventes](https://github.com/MiKL5/PowerBI/blob/master/10_tpVentes1)  
-<!-- <br> -->
-<!-- <h3><a href="projects/sp98">Autres projets</a></h3>  -->
-<!-- <a href="projects/sp98">Analyse et visualisation de données “Fr_carburants” <img src="https://www.gstatic.com/bricks/image/d1a2346b57ea1c97bc4f8f01f289616f45c33d66bcd5b1372252fce3533cae4a.svg" alt="Google Big Query" align="center" height="20px"> <img src="https://www.gstatic.com/analytics-lego/svg/ic_looker_studio.svg" alt="Google Lokker Studio" align="center" height="20px"> </a>   -->
+<a href="https://github.com/MiKL5/TSQL"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="SQL Server" height="16"></a> &nbsp;[SQL Server](https://github.com/MiKL5/TSQL) &nbsp; · &nbsp; <a href="https://github.com/MiKL5/PostgreSQL"><img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="16"></a> &nbsp;[PostgreSQL](https://github.com/MiKL5/PostgreSQL) &nbsp; · &nbsp; <a href="https://github.com/MiKL5/mongodb"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="16"></a> [MongoDB](https://github.com/MiKL5/mongodb) &nbsp; · &nbsp; <a href="https://github.com/MiKL5/neurograph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/neo4j-light.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="16"></picture></a> &nbsp;[Neo4j](https://github.com/MiKL5/neurograph)
 
-<!-- <br><div align="center"><h3><a href="docs" alt="Documentation">Documentation</a></h3><br><br>--><hr>
-<div align="center"><h3><b>Contenu connexe</b></h3></div>
+<br><h3><b>Contenu connexe</b></h3>
 
-🧠 [Data Science](https://github.com/MiKL5/DS)  
-🤖 [Intelligence artificielle](https://github.com/MiKL5/artificial-intelligence/)  
-🤖🧠 [Machine Learning](https://github.com/MiKL5/machine-learning)  
-<!-- 🤖📶 [IOT and AIoT](https://github.com/MiKL5/aiot)  -->
-<!-- 🤖 [Robotique](https://github.com/MiKL5/robotics)   -->
+⚙️ [Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; 📊 [Data Science](https://github.com/MiKL5/DS) &nbsp; · &nbsp; 🤖 [Intelligence artificielle](https://github.com/MiKL5/artificial-intelligence/) &nbsp; · &nbsp; 🧠 [Machine Learning](https://github.com/MiKL5/machine-learning) <!-- &nbsp; · &nbsp; 🤖📶 [IOT and AIoT](https://github.com/MiKL5/aiot) &nbsp; · &nbsp; --><!-- 🤖 [Robotique](https://github.com/MiKL5/robotics) -->
