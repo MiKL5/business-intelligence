@@ -17,6 +17,12 @@ Projet | Compétence mobilisée
 [Chiffres d’affaires des ventes](https://github.com/MiKL5/PowerBI/tree/main/coursework/9_tpVentes) | Indicateurs commerciaux
 [Analyse des ventes](https://github.com/MiKL5/PowerBI/tree/main/coursework/10_tpVentes1) | Analyse décisionnelle
 
+<h3 align="left">Projets en Python</h3>
+
+Projet | Compétence mobilisée | Nature
+:-:|:-:|:-:
+[Job Market](https://github.com/MiKL5/job-market) | Collecte, chargement et rattachement territorial (ETL) | Pipeline de données
+
 <br><h3><b>Sources de données</b></h3>
 
 <a href="https://github.com/MiKL5/TSQL"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="SQL Server" height="16"></a> &nbsp;[SQL Server](https://github.com/MiKL5/TSQL) &nbsp; · &nbsp; <a href="https://github.com/MiKL5/PostgreSQL"><img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="16"></a> &nbsp;[PostgreSQL](https://github.com/MiKL5/PostgreSQL) &nbsp; · &nbsp; <a href="https://github.com/MiKL5/mongodb"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="16"></a> [MongoDB](https://github.com/MiKL5/mongodb) &nbsp; · &nbsp;<a href="https://github.com/MiKL5/neurograph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/neo4j-light.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="16"></picture></a> &nbsp;[Neo4j](https://github.com/MiKL5/neurograph)
